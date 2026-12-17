@@ -1,0 +1,703 @@
+<!DOCTYPE html><html class="light" lang="th"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Quicksand:wght@500;600;700&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&amp;family=Prompt:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;font-family:'Quicksand','Prompt',sans-serif;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-fixed": "#ffdada",
+          "surface-tint": "#a53845",
+          "on-tertiary-fixed-variant": "#5e4200",
+          "inverse-on-surface": "#f4f0ea",
+          "on-error-container": "#93000a",
+          "inverse-primary": "#ffb3b6",
+          "primary": "#a53845",
+          "on-secondary-fixed-variant": "#005046",
+          "surface-container": "#f1ede7",
+          "primary-fixed-dim": "#ffb3b6",
+          "on-tertiary": "#ffffff",
+          "tertiary-fixed": "#ffdea6",
+          "error": "#ba1a1a",
+          "surface-variant": "#e6e2dc",
+          "on-tertiary-container": "#3a2700",
+          "on-primary-container": "#5e0016",
+          "on-error": "#ffffff",
+          "on-secondary-fixed": "#00201b",
+          "outline": "#8a7172",
+          "tertiary-container": "#b58b37",
+          "outline-variant": "#ddc0c0",
+          "surface": "#fdf9f3",
+          "secondary": "#056b5d",
+          "surface-container-low": "#f7f3ed",
+          "surface-container-lowest": "#ffffff",
+          "on-primary": "#ffffff",
+          "on-surface-variant": "#574242",
+          "error-container": "#ffdad6",
+          "secondary-container": "#a0f2e1",
+          "background": "#fdf9f3",
+          "on-primary-fixed-variant": "#85202f",
+          "on-secondary": "#ffffff",
+          "on-primary-fixed": "#40000c",
+          "primary-container": "#e86a75",
+          "secondary-fixed-dim": "#84d5c5",
+          "on-background": "#1c1c18",
+          "surface-dim": "#dddad4",
+          "surface-container-high": "#ebe8e2",
+          "tertiary": "#7c5801",
+          "secondary-fixed": "#a0f2e1",
+          "inverse-surface": "#31302d",
+          "surface-container-highest": "#e6e2dc",
+          "on-secondary-container": "#137163",
+          "surface-bright": "#fdf9f3",
+          "on-surface": "#1c1c18",
+          "tertiary-fixed-dim": "#efbf66",
+          "on-tertiary-fixed": "#271900"
+        },
+        "borderRadius": {
+          "DEFAULT": "1rem",
+          "lg": "2rem",
+          "xl": "3rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-md": "1rem",
+          "margin": "1rem",
+          "space-xl": "2.5rem",
+          "gutter-desktop": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem",
+          "gutter": "1rem",
+          "margin-desktop": "2.5rem"
+        },
+        "fontFamily": {
+          "display-lg": ["Quicksand", "Prompt"],
+          "label-md": ["Plus Jakarta Sans", "Prompt"],
+          "headline-sm": ["Quicksand", "Prompt"],
+          "headline-lg-mobile": ["Quicksand", "Prompt"],
+          "body-md": ["Plus Jakarta Sans", "Prompt"],
+          "display-lg-mobile": ["Quicksand", "Prompt"],
+          "headline-md": ["Quicksand", "Prompt"],
+          "label-sm": ["Plus Jakarta Sans", "Prompt"],
+          "headline-lg": ["Quicksand", "Prompt"],
+          "label-lg": ["Plus Jakarta Sans", "Prompt"],
+          "body-lg": ["Plus Jakarta Sans", "Prompt"],
+          "body-sm": ["Plus Jakarta Sans", "Prompt"]
+        }
+      }
+    }
+  }
+</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen"><style id="thai-typography-rules">body, input, textarea, select, button { font-family: 'IBM Plex Sans Thai', sans-serif; } h1, h2, h3, h4, .font-headline-lg, .font-headline-md, .font-headline-sm, [class*='headline'] { font-family: 'Prompt', sans-serif !important; } button[type='button'], .font-headline-sm span, .font-bold { font-family: 'Prompt', sans-serif; } label, input::placeholder, p, span.font-body-sm, .font-label-md, .font-label-sm { font-family: 'IBM Plex Sans Thai', sans-serif; } .tracking-tight, .text-headline-lg, .text-headline-sm { font-family: 'Prompt', sans-serif !important; }</style><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-[0_4px_20px_rgba(232,106,117,0.06)]"><div class="h-20 max-w-[1440px] mx-auto px-4 md:px-8 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><a class="flex items-center gap-2.5 group" data-path="explore" href="#"><div class="w-11 h-11 rounded-2xl overflow-hidden bg-primary-fixed flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3O1wipuWAKqRdMe9acWe8l1xETqNTZG6DeInyAoHc3XJEgT0tR98DSaR8j23GrhFU_ywJpx8otSsHniJ3MJsJWD8L_yZ3e9WPAIFMXiUswbzLNc27kAYTlbn9zYyjb7fvRDvVDXujv8uZZC2ZHVeMqAYB3ZkQlANvDo4pd1GCOMgJPl9GCXSvVmydFvsifckJkr2-_ZkxbVHABeTaBAdgwq892jCpbCaZvXVxAy6EOA" alt="สารทเมืองเพชร" class="w-full h-full object-cover"></div><div class="flex flex-col"><span class="font-headline-md text-headline-sm font-bold tracking-tight text-primary leading-none flex items-center gap-1">สารทเมืองเพชร<span class="text-xs text-primary-container">✨</span></span><span class="text-[11px] font-medium text-on-surface-variant tracking-wider">กระยาสารทเมืองเพชร กวนเตาถ่าน</span></div></a></div><div class="hidden md:flex flex-1 max-w-xl mx-4"><div class="relative flex items-center w-full bg-surface-container-lowest border border-outline-variant/50 rounded-full px-4 py-2 shadow-sm focus-within:ring-2 focus-within:ring-primary-container/40 focus-within:border-primary-container transition-all"><span class="material-symbols-outlined text-primary-container mr-2 text-[20px]">search</span><input class="w-full bg-transparent border-0 outline-none text-on-surface placeholder:text-outline font-body-sm text-body-sm" placeholder="ค้นหากระยาสารทสารทเมืองเพชร, กวนเตาถ่าน, ทองหยอด..." type="text" fdprocessedid="zsrwud"><button class="bg-primary-fixed hover:bg-primary-container hover:text-white px-4 py-1.5 rounded-full font-label-md text-xs font-bold text-on-primary-fixed-variant transition-all shadow-sm" type="button" fdprocessedid="i66zm">ค้นหา 🌸</button></div></div><div class="flex items-center gap-2 shrink-0"><a class="w-10 h-10 rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors flex items-center justify-center" data-path="notifications" href="#" title="การแจ้งเตือน"><span class="material-symbols-outlined text-[22px]">notifications</span></a><a class="w-10 h-10 rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors flex items-center justify-center" data-path="wishlist" href="#" title="รายการโปรด"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a class="relative w-10 h-10 rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors flex items-center justify-center" data-path="cart" href="#" title="ตะกร้าสินค้า"><span class="material-symbols-outlined text-[22px]">shopping_basket</span><span class="absolute -top-0.5 -right-0.5 flex h-5 min-w-[20px] px-1 items-center justify-center rounded-full bg-primary-container text-white font-bold text-[11px] shadow-sm animate-bounce">3</span></a><div class="hidden sm:flex items-center gap-2 ml-2"><a class="px-4 py-2 rounded-full font-label-md text-label-md text-on-surface hover:text-primary hover:bg-surface-container transition-colors" data-path="login" href="#">เข้าสู่ระบบ</a><a class="bg-primary-container text-white px-5 py-2 rounded-full font-headline-sm text-sm font-bold hover:shadow-[0_4px_16px_rgba(232,106,117,0.4)] hover:scale-105 active:scale-95 transition-all flex items-center gap-1.5" data-path="register" href="#"><span>สมัครสมาชิก</span> <span>🎀</span></a></div><div class="w-9 h-9 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center ml-1 border border-secondary/20 shadow-sm shrink-0"><span class="material-symbols-outlined text-[20px]">cruelty_free</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<!-- Progress Stepper / Breadcrumbs -->
+<section class="w-full bg-surface-container-low/70 py-6 px-4 md:px-8">
+<div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-fixed text-primary font-bold text-sm shadow-xs">
+          🌾
+        </span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">ชำระเงินอย่างปลอดภัย</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">สูตรโบราณ กวนสดใหม่ ส่งตรงถึงหน้าบ้าน</span>
+</div>
+</div>
+<!-- Step Indicator -->
+<nav aria-label="ขั้นตอนการสั่งซื้อ" class="flex items-center gap-2 sm:gap-4">
+<!-- Step 1: Cart -->
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md">
+<span class="w-7 h-7 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center text-xs font-bold shadow-xs">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<span class="hidden sm:inline">ตะกร้าสินค้า</span>
+</div>
+<div class="w-8 sm:w-12 h-0.5 bg-secondary-fixed"></div>
+<!-- Step 2: Shipping & Payment (Active) -->
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md">
+<span class="w-7 h-7 rounded-full bg-primary-container text-white flex items-center justify-center text-xs font-bold shadow-md shadow-primary-container/30 ring-4 ring-primary-fixed">
+            2
+          </span>
+<span class="font-bold">ข้อมูลจัดส่ง &amp; ชำระเงิน</span>
+<span class="text-xs">✨</span>
+</div>
+<div class="w-8 sm:w-12 h-0.5 bg-outline-variant/40"></div>
+<!-- Step 3: Complete -->
+<div class="flex items-center gap-2 text-outline font-label-md text-label-md opacity-70">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-outline flex items-center justify-center text-xs font-bold">
+            3
+          </span>
+<span class="hidden sm:inline">สั่งซื้อสำเร็จ</span>
+</div>
+</nav>
+</div>
+</section>
+<!-- Main Content Flow: Two-Column Checkout Layout -->
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-8 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT COLUMN: Forms, Delivery & Payment Options (Approx 65%) -->
+<div class="lg:col-span-7 xl:col-span-8 flex flex-col gap-6">
+<!-- Announcement / Freshness Guarantee Pill -->
+<div class="flex items-center gap-3.5 bg-secondary-fixed/50 text-on-secondary-fixed-variant px-5 py-3.5 rounded-2xl shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0" style="font-variation-settings: 'FILL' 1;">eco</span>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between w-full gap-1">
+<p class="font-body-sm text-body-sm font-medium"><span class="font-bold text-secondary">อบและกวนสดใหม่ทุกเช้า:</span> กระยาสารทสารทเมืองเพชรบรรจุในซองสุญญากาศ สดใหม่ทุกวัน</p>
+<span class="shrink-0 inline-flex items-center gap-1 font-label-sm text-label-sm bg-surface-container-lowest/80 text-secondary px-2.5 py-0.5 rounded-full">
+              สูตรหวานพอดี 🍯
+            </span>
+</div>
+</div>
+<!-- SECTION 1: ข้อมูลที่อยู่จัดส่ง -->
+<section class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-[0_8px_24px_-4px_rgba(184,115,107,0.08)] flex flex-col gap-5">
+<div class="flex items-center justify-between border-b-0 pb-1">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary font-bold shadow-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-sm font-bold text-on-surface flex items-center gap-2">
+                  ข้อมูลที่อยู่จัดส่ง
+                  <span class="text-xs bg-primary-fixed text-primary px-2.5 py-0.5 rounded-full font-label-sm">ขั้นตอนที่ 1</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">โปรดระบุที่อยู่ปลายทางเพื่อให้ขนมส่งถึงอย่างปลอดภัย</p>
+</div>
+</div>
+<!-- Quick Address Select Pill -->
+<button class="hidden sm:inline-flex items-center gap-1.5 font-label-md text-label-md text-primary bg-primary-fixed/50 hover:bg-primary-fixed px-3.5 py-1.5 rounded-full transition-colors active:translate-y-0.5" type="button" fdprocessedid="zud5ls">
+<span class="material-symbols-outlined text-[16px]">bookmark_heart</span>
+              ที่อยู่เดิมที่บันทึกไว้
+            </button>
+</div>
+<!-- Saved Address Chips for Fast Selection -->
+<div class="flex flex-wrap gap-2 pt-1">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="saved_preset" type="radio">
+<div class="px-3.5 py-2 rounded-full text-xs font-label-md bg-primary-fixed/40 text-on-primary-fixed-variant peer-checked:bg-primary-container peer-checked:text-white transition-all shadow-xs flex items-center gap-1.5">
+<span>🏡 บ้านหลัก (ลาดพร้าว, กทม.)</span>
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="saved_preset" type="radio">
+<div class="px-3.5 py-2 rounded-full text-xs font-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all shadow-xs flex items-center gap-1.5">
+<span>🏢 ออฟฟิศ (สาทร)</span>
+</div>
+</label>
+<button class="px-3.5 py-2 rounded-full text-xs font-label-md text-primary hover:bg-primary-fixed/30 transition-all flex items-center gap-1" type="button" fdprocessedid="anpd49">
+<span class="material-symbols-outlined text-[14px]">add</span> กรอกที่อยู่ใหม่
+            </button>
+</div>
+<!-- Address Form Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+                ชื่อ-นามสกุล ผู้รับ <span class="text-primary">*</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[18px]">person</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" placeholder="เช่น สุภาพร ใจดี" type="text" value="มนัสชนก ธนศิลป์มงคล" fdprocessedid="ilp3w">
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+                เบอร์โทรศัพท์ติดต่อ <span class="text-primary">*</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[18px]">phone_iphone</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" placeholder="08x-xxx-xxxx" type="tel" value="089-456-7890" fdprocessedid="jwun2">
+</div>
+</div>
+<!-- Address Line -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+                บ้านเลขที่, ถนน, ซอย, หรือชื่ออาคาร / หมู่บ้าน <span class="text-primary">*</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[18px]">home</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" placeholder="เลขที่ห้อง, ชั้น, ชื่อตึก, ซอย" type="text" value="88/192 หมู่บ้านสิรินดาการ์เด้น ซอยลาดพร้าว 71" fdprocessedid="cr8swl">
+</div>
+</div>
+<!-- Sub-district & District -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">แขวง / ตำบล <span class="text-primary">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" type="text" value="สะพานสอง" fdprocessedid="z3e5ri">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">เขต / อำเภอ <span class="text-primary">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" type="text" value="วังทองหลาง" fdprocessedid="vxbd6">
+</div>
+<!-- Province & Zip -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">จังหวัด <span class="text-primary">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" type="text" value="กรุงเทพมหานคร" fdprocessedid="a68n7g">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">รหัสไปรษณีย์ <span class="text-primary">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" type="text" value="10310" fdprocessedid="3vo6mh">
+</div>
+<!-- Delivery Note -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface flex items-center justify-between">
+<span>หมายเหตุสำหรับพนักงานส่ง (ช่วยให้จัดส่งแม่นยำขึ้น)</span>
+<span class="text-outline text-xs">ไม่จำเป็นต้องระบุ</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[18px]">chat_bubble_outline</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/60 shadow-xs" type="text" value="โทรแจ้งก่อนส่ง ขนมกรอบร้านสารทเมืองเพชร รบกวนวางในที่ร่ม หรือฝากป้อมยาม 🌾" fdprocessedid="ltzppe">
+</div>
+</div>
+</div>
+<!-- Save Default Address Toggle -->
+<label class="flex items-center gap-3 cursor-pointer pt-2 select-none">
+<input checked="" class="w-5 h-5 rounded-lg text-primary-container focus:ring-primary-container bg-surface-container-low border-0 shadow-xs" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">บันทึกเป็นที่อยู่เริ่มต้นสำหรับการสั่งซื้อครั้งต่อไป 🌸</span>
+</label>
+</section>
+<!-- SECTION 2: วิธีการจัดส่ง (Delivery Method) -->
+<section class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-[0_8px_24px_-4px_rgba(184,115,107,0.08)] flex flex-col gap-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary font-bold shadow-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-sm font-bold text-on-surface flex items-center gap-2">
+                ตัวเลือกการจัดส่ง
+                <span class="text-xs bg-secondary-fixed text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-label-sm">แพ็กพิเศษ</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">คัดสรรกล่องกันกระแทกพิเศษ 3 ชั้น ขนมคงทรงสวยไม่แตกหัก</p>
+</div>
+</div>
+<!-- Delivery Options Radio List -->
+<div class="flex flex-col gap-3">
+<!-- Option 1: Standard / Express Free -->
+<label class="flex items-start gap-4 p-4 rounded-2xl bg-surface-container-low/70 hover:bg-surface-container transition-all cursor-pointer ring-2 ring-primary-container/60 shadow-xs relative">
+<input checked="" class="mt-1 text-primary-container focus:ring-primary-container border-0" name="shipping_method" type="radio" value="express">
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface flex items-center gap-2">
+                    จัดส่งด่วน Express ห่อกันกระแทก 3 ชั้น 
+                    <span class="text-xs bg-primary-fixed text-primary px-2 py-0.5 rounded-full font-bold">แนะนำ ✨</span>
+</span>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm line-through text-outline">฿45</span>
+<span class="font-label-lg text-label-lg font-bold text-secondary">ฟรี!</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  ได้รับสินค้าภายใน 1-2 วันทำการ (กทม. และปริมณฑล มักถึงวันถัดไป)
+                </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-xs text-secondary-fixed-dim bg-secondary/10 px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[14px]">inventory_2</span> ห่อแอร์บับเบิ้ลหนาแน่น
+                  </span>
+<span class="inline-flex items-center gap-1 font-label-sm text-xs text-tertiary bg-tertiary-fixed/40 px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[14px]">security</span> ประกันแตก 100%
+                  </span>
+</div>
+</div>
+</label>
+<!-- Option 2: Cold / Freshness Protected Delivery -->
+<label class="flex items-start gap-4 p-4 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low transition-all cursor-pointer shadow-xs">
+<input class="mt-1 text-primary-container focus:ring-primary-container border-0" name="shipping_method" type="radio" value="chilled">
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface flex items-center gap-2">
+                    รถควบคุมความชื้นและอุณหภูมิพิเศษ (Cool Chilled)
+                  </span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">+฿60</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  เหมาะสำหรับสั่งจำนวนมาก ขนส่งด้วยอุณหภูมิ 22-25°C เพื่อรักษารสมะพร้าวคั่วและน้ำตาลโตนดสดเหมือนเพิ่งออกจากเตา
+                </p>
+</div>
+</label>
+</div>
+<!-- Reassurance Mini Banner -->
+<div class="bg-surface-container p-3.5 rounded-2xl flex items-center gap-3">
+<span class="text-xl">🛡️</span>
+<p class="font-body-sm text-xs text-on-surface-variant leading-relaxed"><strong class="text-on-surface">คำสัญญาจากสารทเมืองเพชร:</strong> หากได้รับแล้วขนมแตก เละ หรือชื้นเหนียว ถ่ายรูปแจ้งทาง LINE เคลมส่งกล่องใหม่ฟรีทันทีไม่ต้องส่งคืน!</p>
+</div>
+</section>
+<!-- SECTION 3: วิธีการชำระเงิน (Payment Options) -->
+<section class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-[0_8px_24px_-4px_rgba(184,115,107,0.08)] flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary font-bold shadow-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-sm font-bold text-on-surface flex items-center gap-2">
+                  วิธีการชำระเงิน
+                </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">เลือกช่องทางที่สะดวก ปลอดภัย ไม่มีค่าธรรมเนียมแอบแฝง</p>
+</div>
+</div>
+<span class="hidden sm:inline-flex items-center gap-1 font-label-sm text-xs text-secondary bg-secondary-fixed/50 px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">lock</span> ปลอดภัย 256-bit
+            </span>
+</div>
+<!-- Payment Tabs / Options -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 pt-2">
+<!-- Tab 1: PromptPay QR (Active) -->
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="payment_channel" type="radio" value="promptpay">
+<div class="h-full flex flex-col items-center justify-center text-center p-4 rounded-2xl bg-surface-container-low peer-checked:bg-primary-fixed peer-checked:shadow-sm transition-all gap-2">
+<span class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[20px]">qr_code_2</span>
+</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">PromptPay QR</span>
+<span class="text-[11px] font-label-sm text-primary">ยอดฮิต • ไวสุด ⚡</span>
+</div>
+</label>
+<!-- Tab 2: Credit / Debit -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="payment_channel" type="radio" value="card">
+<div class="h-full flex flex-col items-center justify-center text-center p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container peer-checked:bg-primary-fixed transition-all gap-2">
+<span class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant shadow-xs">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">บัตรเครดิต/เดบิต</span>
+<span class="text-[11px] font-label-sm text-outline">Visa, Master</span>
+</div>
+</label>
+<!-- Tab 3: COD -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="payment_channel" type="radio" value="cod">
+<div class="h-full flex flex-col items-center justify-center text-center p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container peer-checked:bg-primary-fixed transition-all gap-2">
+<span class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant shadow-xs">
+<span class="material-symbols-outlined text-[20px]">handshake</span>
+</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">เก็บเงินปลายทาง</span>
+<span class="text-[11px] font-label-sm text-outline">+฿20 ค่าบริการ</span>
+</div>
+</label>
+<!-- Tab 4: TrueMoney / App -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="payment_channel" type="radio" value="wallet">
+<div class="h-full flex flex-col items-center justify-center text-center p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container peer-checked:bg-primary-fixed transition-all gap-2">
+<span class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant shadow-xs">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">TrueMoney</span>
+<span class="text-[11px] font-label-sm text-outline">วอลเล็ททันใจ</span>
+</div>
+</label>
+</div>
+<!-- PromptPay Active Card Body Preview -->
+<div class="bg-surface-container-low p-5 rounded-2xl flex flex-col md:flex-row items-center gap-6 mt-1">
+<div class="w-40 h-40 bg-surface-container-lowest p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center shrink-0">
+<!-- Cute Simulated QR Code with Thai Floral Center -->
+<div class="relative w-full h-full flex flex-col justify-between p-1 bg-surface-container-low rounded-xl">
+<div class="flex justify-between">
+<div class="w-6 h-6 bg-on-surface rounded-xs"></div>
+<div class="w-6 h-6 bg-on-surface rounded-xs"></div>
+</div>
+<div class="flex items-center justify-center">
+<span class="w-7 h-7 rounded-full bg-primary-container text-white flex items-center justify-center text-xs font-bold shadow-xs">
+                    🌾
+                  </span>
+</div>
+<div class="flex justify-between">
+<div class="w-6 h-6 bg-on-surface rounded-xs"></div>
+<div class="w-3 h-3 bg-on-surface rounded-full self-end"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 w-full text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2">
+<span class="font-headline-sm text-sm font-bold text-primary">สแกน PromptPay QR อัตโนมัติ</span>
+<span class="text-xs bg-secondary-fixed text-secondary px-2 py-0.5 rounded-full font-label-sm">ตรวจสอบสลิปทันที</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                เมื่อกดยืนยันคำสั่งซื้อ ระบบจะสร้าง QR Code พร้อมยอดเงิน <strong class="text-primary font-bold">฿420</strong> ให้คุณสแกนผ่านแอปธนาคารใดก็ได้ทันที (ไม่ต้องอัปโหลดสลิปเอง)
+              </p>
+<div class="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-1 text-xs text-outline font-label-sm">
+<span>✓ กสิกรไทย</span>
+<span>✓ ไทยพาณิชย์</span>
+<span>✓ กรุงเทพ</span>
+<span>✓ กรุงไทย</span>
+<span>✓ ออมสิน</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: คูปองส่วนลด & คะแนนสะสม (Coupon & Mimi Points) -->
+<section class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-[0_8px_24px_-4px_rgba(184,115,107,0.08)] flex flex-col gap-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary font-bold shadow-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">redeem</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-sm font-bold text-on-surface flex items-center gap-2">
+                ส่วนลดพิเศษ &amp; คะแนนสะสม
+              </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ใส่โค้ดส่วนลดโปรโมชั่น หรือแลกคะแนนเพื่อรับความคุ้มค่า</p>
+</div>
+</div>
+<!-- Coupon Input Form -->
+<div class="flex flex-col sm:flex-row gap-3">
+<div class="relative flex-1 flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-primary text-[20px]">confirmation_number</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-full bg-surface-container-low text-on-surface font-label-md uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs" placeholder="กรอกโค้ดส่วนลด เช่น KRAYA50" type="text" value="CUTEKRAYA" fdprocessedid="khh70h">
+</div>
+<button class="bg-primary text-on-primary hover:bg-on-primary-fixed-variant px-6 py-3 rounded-full font-label-md text-label-md font-bold transition-all shadow-md active:translate-y-0.5 flex items-center justify-center gap-1.5 shrink-0" type="button" fdprocessedid="hjreua">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span>ใช้โค้ดแล้ว (-฿50)</span>
+</button>
+</div>
+<!-- Mimi Points Toggle Section -->
+<div class="flex items-center justify-between p-4 rounded-2xl bg-surface-container-low/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center text-base shadow-xs">
+                ⭐
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1.5">ใช้คะแนนสะสม <span class="text-xs bg-tertiary-fixed/60 text-on-tertiary-container px-2 py-0.5 rounded-full">มี 120 แต้ม</span></span>
+<span class="font-body-sm text-xs text-on-surface-variant">ใช้ 120 แต้ม เพื่อแลกรับส่วนลดเพิ่ม ฿12</span>
+</div>
+</div>
+<!-- Switch Toggle -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value="">
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</section>
+</div>
+<!-- RIGHT COLUMN: Order Summary (Sticky, Approx 35%) -->
+<aside class="lg:col-span-5 xl:col-span-4 sticky top-28 flex flex-col gap-5">
+<!-- Summary Card Container -->
+<div class="bg-surface-container-lowest p-6 sm:p-7 rounded-xl shadow-[0_12px_32px_-6px_rgba(184,115,107,0.14)] flex flex-col gap-5">
+<!-- Header -->
+<div class="flex items-center justify-between pb-3 border-b-0">
+<div class="flex items-center gap-2">
+<span class="text-xl">🧺</span>
+<h3 class="font-headline-md text-headline-sm font-bold text-on-surface">สรุปคำสั่งซื้อ</h3>
+</div>
+<span class="font-label-md text-xs bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full font-bold">
+              3 รายการ
+            </span>
+</div>
+<!-- Product Item List -->
+<div class="flex flex-col gap-4">
+<!-- Item 1: Traditional Recipe -->
+<div class="flex items-center gap-3.5">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-low shrink-0 shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Traditional Thai Krayasat crispy sweet snack bar made from puffed rice, roasted peanuts, white and black sesame seeds caramelized in organic golden palm sugar, warm daylight food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIlVkvLqgFzUgQwdcREqpU7LMTzqcpQi9bhhi5TizYxVYytyoT82LDx_xLI4mtNNIs0oIrM_7Wn22Df7MerAxxHcv-7N7rz6SfxHXh302hhTfrYk0JoLLdaA_palVtTjkEQyMxTmQO0uhq9wBHd_fbPqSNEa8HovzbzfkiSiUXegHudjnyvhyDZ6B0R0OSWp6CjE8oIpFKqahGaTgHWi8TkoJjozVgv0BD-mZBtIac">
+<span class="absolute bottom-0 right-0 bg-primary-container text-white text-[10px] font-bold px-1.5 py-0.5 rounded-tl-lg">
+                  x2
+                </span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<h4 class="font-label-md text-label-md font-bold text-on-surface truncate">
+                  กระยาสารทสูตรโบราณดั้งเดิม
+                </h4>
+<span class="font-body-sm text-xs text-on-surface-variant truncate">
+                  น้ำตาลมะพร้าวแท้ 100% (กล่อง 150g)
+                </span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-md text-label-md font-bold text-primary">฿170</span>
+<span class="font-body-sm text-xs line-through text-outline">฿210</span>
+</div>
+</div>
+</div>
+<!-- Item 2: Pandan Aroma (Using IMAGE_15 token) -->
+<div class="flex items-center gap-3.5">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-low shrink-0 shadow-xs">
+<img alt="กระยาสารทใบเตยหอม มะพร้าวอ่อน" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAzud7wdOBotrB8d3PSR-aMHbSR424e-m_NA_LaNPzH1706KzV9lrZtxwNm3CaqKl51VdYAEXfNwNDhuzYQL1u45AXzvHDBfEDkbFEKR3Fx9UpVIHHYeE5mwFRw3RtZj_YbmqaBDkh0e98tI04BuotJfe4HPH3aC2RyYJj7pFvIGV45Uk5V3Zm_OrUADjXazhQ8DgFwwJQBKPeBR-QxkaYj-Ttdc2lucF09IVJX3l75fA">
+<span class="absolute bottom-0 right-0 bg-primary-container text-white text-[10px] font-bold px-1.5 py-0.5 rounded-tl-lg">
+                  x1
+                </span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<h4 class="font-label-md text-label-md font-bold text-on-surface truncate">
+                  กระยาสารทใบเตยหอม มะพร้าวอ่อน
+                </h4>
+<span class="font-body-sm text-xs text-on-surface-variant truncate">
+                  ใบเตยคั้นสด หอมฟุ้ง (กล่อง 150g)
+                </span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-md text-label-md font-bold text-primary">฿90</span>
+</div>
+</div>
+</div>
+<!-- Item 3: Gift Set Premium Box -->
+<div class="flex items-center gap-3.5">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden bg-surface-container-low shrink-0 shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Traditional Thai dessert gift box made from rustic brown craft paper tied with natural banana string containing assorted Krayasat Thai sweet snack bars arranged on banana leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRarMbhH2USQgw2OU4qhQE-vEu6xwjq9F2rvC550vcdlX1uht8K4xDHgYfuED5Eh2Xy_fLg818SQGoDrpxZHvlwUR_KFC7kYHwDuCDQq7My2fTDM77AoqVCpRn7GvftI7CJI4HyyuQGLpjDCKhCbYOr33mK3ynGMEC_chj4K3D51c490kAgWnnOBl-yZn4Nl0ykChm0zM-433WP2tO02sQSWklJ4y_-rmhj0KqfBQM">
+<span class="absolute bottom-0 right-0 bg-primary-container text-white text-[10px] font-bold px-1.5 py-0.5 rounded-tl-lg">
+                  x1
+                </span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<h4 class="font-label-md text-label-md font-bold text-on-surface truncate">
+                  เซ็ตของขวัญกระยาสารทรวม 6 รสชาติ
+                </h4>
+<span class="font-body-sm text-xs text-on-surface-variant truncate">
+                  พรีเมียมคราฟต์ ผูกเชือกกล้วยธรรมชาติ
+                </span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-md text-label-md font-bold text-primary">฿320</span>
+<span class="font-body-sm text-xs line-through text-outline">฿390</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Price Calculations Box -->
+<div class="flex flex-col gap-2.5 pt-3 border-t-0 bg-surface-container-low/70 p-4 rounded-2xl">
+<div class="flex justify-between items-center font-body-sm text-body-sm text-on-surface-variant">
+<span>รวมค่าสินค้า (4 กล่อง)</span>
+<span class="text-on-surface font-medium">฿580</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm text-secondary">
+<span class="flex items-center gap-1">
+<span>ส่วนลดสินค้าโปรโมชั่น</span>
+<span class="text-xs">🏷️</span>
+</span>
+<span class="font-bold">-฿110</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm text-on-surface-variant">
+<span>ค่าจัดส่งด่วนพัสดุห่อหนาพิเศษ</span>
+<div class="flex items-center gap-1.5">
+<span class="line-through text-outline text-xs">฿45</span>
+<span class="font-bold text-secondary">ฟรี (ครบ ฿399)</span>
+</div>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm text-primary">
+<span class="flex items-center gap-1">
+<span>คูปองส่วนลด (CUTEKRAYA)</span>
+<span class="text-xs">🎀</span>
+</span>
+<span class="font-bold">-฿50</span>
+</div>
+<div class="h-0.5 bg-outline-variant/30 my-1"></div>
+<!-- Net Total -->
+<div class="flex justify-between items-baseline pt-1">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">ยอดชำระสุทธิ</span>
+<span class="font-body-sm text-xs text-secondary font-medium">✨ ประหยัดรวมทั้งสิ้น ฿160</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight">฿420</span>
+<span class="font-body-sm text-[11px] text-outline">รวมภาษีมูลค่าเพิ่มแล้ว</span>
+</div>
+</div>
+</div>
+<!-- Points Earned Tag -->
+<div class="flex items-center justify-between px-3.5 py-2.5 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed-variant text-xs font-label-md">
+<span class="flex items-center gap-1.5">
+<span>🎉 คำสั่งซื้อนี้ได้รับ:</span>
+</span>
+<span class="font-bold text-tertiary">+42 คะแนนสะสม (สะสมไว้ลดครั้งหน้า)</span>
+</div>
+<!-- Primary CTA Button -->
+<button class="w-full bg-primary-container text-white py-4 px-6 rounded-full font-headline-sm text-headline-sm font-bold shadow-[0_6px_20px_rgba(232,106,117,0.4)] hover:shadow-[0_8px_28px_rgba(232,106,117,0.5)] hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2 group" type="button" fdprocessedid="bw4ymm">
+<span class="material-symbols-outlined text-[22px] group-hover:scale-110 transition-transform">lock</span>
+<span>ยืนยันและชำระเงิน ฿420</span>
+<span class="text-lg">💖</span>
+</button>
+<!-- Security Badges & Trust Symbols -->
+<div class="flex flex-col gap-2.5 pt-2">
+<div class="flex items-center justify-center gap-4 text-on-surface-variant font-label-sm text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>ของแท้ 100%</span>
+</div>
+<span>•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">shield</span>
+<span>ปลอดภัยได้มาตรฐาน</span>
+</div>
+<span>•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">cycle</span>
+<span>เคลมง่าย</span>
+</div>
+</div>
+<!-- Customer Service Mini Link -->
+<a class="text-center font-body-sm text-xs text-outline hover:text-primary transition-colors flex items-center justify-center gap-1" href="#"><span class="material-symbols-outlined text-[14px]">support_agent</span><span>มีข้อสงสัยหรือต้องการใบกำกับภาษี? แชทกับสารทเมืองเพชรได้ตลอดเวลา</span></a>
+</div>
+</div>
+<!-- Additional Warm Grandma Tip Card -->
+<div class="bg-surface-container-low p-4 rounded-2xl flex items-start gap-3 shadow-xs"><div class="w-8 h-8 rounded-full overflow-hidden shrink-0 shadow-xs"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3O1wipuWAKqRdMe9acWe8l1xETqNTZG6DeInyAoHc3XJEgT0tR98DSaR8j23GrhFU_ywJpx8otSsHniJ3MJsJWD8L_yZ3e9WPAIFMXiUswbzLNc27kAYTlbn9zYyjb7fvRDvVDXujv8uZZC2ZHVeMqAYB3ZkQlANvDo4pd1GCOMgJPl9GCXSvVmydFvsifckJkr2-_ZkxbVHABeTaBAdgwq892jCpbCaZvXVxAy6EOA" alt="สารทเมืองเพชร" class="w-full h-full object-cover"></div><div class="flex flex-col gap-0.5"><span class="font-label-md text-label-md font-bold text-on-surface">เคล็ดลับความอร่อยสารทเมืองเพชร:</span><p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">เมื่อได้รับแล้ว หากชอบความกรอบฟูเป็นพิเศษ แนะนำแช่ตู้เย็นสัก 10 นาที หรือทานคู่กับชาร้อนกลิ่นมะลิ จะเข้ากันที่สุดกับรสชาติสารทเมืองเพชรจ้า!</p></div></div>
+</aside>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 mt-12"><div class="max-w-[1440px] mx-auto px-4 md:px-8 py-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-10"><div class="lg:col-span-2 flex flex-col gap-3"><div class="flex items-center gap-2.5"><div class="w-10 h-10 rounded-2xl overflow-hidden bg-primary-fixed flex items-center justify-center shadow-xs"><img src="https://lh3.googleusercontent.com/aida/ALJJyrA3O1wipuWAKqRdMe9acWe8l1xETqNTZG6DeInyAoHc3XJEgT0tR98DSaR8j23GrhFU_ywJpx8otSsHniJ3MJsJWD8L_yZ3e9WPAIFMXiUswbzLNc27kAYTlbn9zYyjb7fvRDvVDXujv8uZZC2ZHVeMqAYB3ZkQlANvDo4pd1GCOMgJPl9GCXSvVmydFvsifckJkr2-_ZkxbVHABeTaBAdgwq892jCpbCaZvXVxAy6EOA" alt="สารทเมืองเพชร" class="w-full h-full object-cover"></div><span class="font-headline-md text-lg font-bold tracking-tight text-primary">สารทเมืองเพชร 🌾✨</span></div><p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed">ร้านขนมไทยโบราณและกระยาสารทกวนสดสูตรเมืองเพชร ส่งมอบรสชาติดั้งเดิมหอมละมุนน้ำตาลโตนดแท้ ในทุกคำ</p><div class="flex items-center gap-3 text-on-surface-variant mt-1"><span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-colors cursor-pointer text-sm">🌾</span><span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-colors cursor-pointer text-sm">🍯</span><span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-colors cursor-pointer text-sm">🥥</span><span class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-colors cursor-pointer text-sm">🌸</span></div></div><div class="flex flex-col gap-2.5"><h4 class="font-headline-sm text-sm font-bold text-on-surface">หมวดหมู่ขนมไทย</h4><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">กระยาสารทกรอบกวนสด</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">ขนมไทยมงคล 9 ชนิด</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">ขนมชั้นใบเตย &amp; เปียกปูน</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">ขนมต้ม &amp; มะพร้าวแก้ว</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">เซ็ตของฝากงานบุญ</a></div><div class="flex flex-col gap-2.5"><h4 class="font-headline-sm text-sm font-bold text-on-surface">ช่วยเหลือ &amp; บริการ</h4><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">คำถามที่พบบ่อย (FAQ)</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">การจัดส่ง &amp; แพ็กเกจสุญญากาศ</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">รับประกันความสดใหม่ &amp; เคลม</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">สั่งซื้อปริมาณมากสำหรับงานเลี้ยง</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">แชทคุยกับสารทเมืองเพชร</a></div><div class="flex flex-col gap-2.5"><h4 class="font-headline-sm text-sm font-bold text-on-surface">เกี่ยวกับสารทเมืองเพชร</h4><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">เรื่องราวสูตรลับเตาถ่านเมืองเพชร</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">ความใส่ใจในวัตถุดิบท้องถิ่น</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">หน้าร้าน &amp; โรงคั่วโบราณ</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">สาระน่ารู้ขนมไทยโบราณ</a><a class="font-body-sm text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">ร่วมเป็นพันธมิตรกับเรา</a></div></div><div class="pt-6 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4"><div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-xs"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>ระบบชำระเงินปลอดภัย รองรับพร้อมเพย์ บัตรเครดิต และผ่อน 0%</div><p class="font-body-sm text-xs text-outline">© 2025 สารทเมืองเพชร (ขนมไทย &amp; กระยาสารทกวนสด) สงวนลิขสิทธิ์ทั้งหมด ด้วยรักและใส่ใจ ❤️</p></div></div></footer>
+
+
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span>
+
+<span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
+</html>
+<style>
+  .payment-confirm-button { background:linear-gradient(135deg,#e86a75,#c84d68)!important; border:0; box-shadow:0 10px 24px rgba(200,77,104,.28)!important; transition:transform .2s ease, box-shadow .2s ease, filter .2s ease; }
+  .payment-confirm-button:hover { filter:saturate(1.12) brightness(.97); transform:translateY(-2px); box-shadow:0 14px 28px rgba(200,77,104,.36)!important; }
+  .payment-confirm-button:active { transform:translateY(0) scale(.98); }
+</style>
+<script>
+  (() => {
+    const main = document.querySelector('main');
+    if (!main || main.querySelector('[data-guest-checkout]')) return;
+    const notice = document.createElement('div');
+    notice.dataset.guestCheckout = 'true';
+    notice.className = 'mx-auto mb-5 flex max-w-[1280px] items-center gap-3 rounded-2xl border border-[#b8d9c4] bg-[#effaf2] px-5 py-3 text-sm text-[#356b4a] shadow-sm';
+    notice.innerHTML = '<span class="text-lg">✓</span><div><strong class="font-bold">ซื้อก่อนได้เลย ไม่ต้องสมัครสมาชิก</strong><div class="text-xs opacity-80">กรอกข้อมูลจัดส่งและชำระเงินในฐานะลูกค้าทั่วไปได้ทันที หากต้องการสมัครสมาชิก เราจะชวนหลังสั่งซื้อสำเร็จ</div></div>';
+    main.prepend(notice);
+  })();
+</script>
+<script>
+  (() => {
+    const paymentButton = [...document.querySelectorAll('button')].find(button => button.textContent.includes('ยืนยันและชำระเงิน'));
+    if (!paymentButton) return;
+    paymentButton.classList.add('payment-confirm-button');
+    paymentButton.addEventListener('click', () => {
+      const form = document.querySelector('form');
+      if (form && !form.reportValidity()) return;
+      let cart;
+      try { cart = JSON.parse(localStorage.getItem('sart-cart') || '[]'); } catch { cart = []; }
+      if (!Array.isArray(cart) || !cart.length) { alert('กรุณาเลือกสินค้าใส่ตะกร้าก่อนชำระเงิน'); return; }
+      const total = cart.reduce((sum, item) => sum + Number(item.price || 0) * Number(item.qty || 0), 0);
+      localStorage.setItem('last-order', JSON.stringify({ id: `ST-${Date.now().toString().slice(-8)}`, total: total + (total >= 399 ? 0 : 40), guest: true }));
+      try {
+        const adminData = JSON.parse(localStorage.getItem('sart-admin-data-v1') || 'null');
+        const orderId = JSON.parse(localStorage.getItem('last-order')).id;
+        if (adminData && Array.isArray(adminData.orders) && !adminData.orders.some(order => order.id === orderId)) {
+          adminData.orders.unshift({ id: orderId, customer: 'ลูกค้าทั่วไป', total: total + (total >= 399 ? 0 : 40), status: 'รอชำระเงิน', date: new Date().toISOString().slice(0, 10) });
+          localStorage.setItem('sart-admin-data-v1', JSON.stringify(adminData));
+        }
+      } catch { /* keep checkout successful even if the optional demo admin store is unavailable */ }
+      window.location.href = './thank_you_page/code.html?guest=1';
+    });
+  })();
+</script>
+<script src="./image-fallback.js"></script>
+<script>
+  (() => {
+    const button = [...document.querySelectorAll('button')].find(item => item.textContent.includes('ยืนยันและชำระเงิน'));
+    if (button) {
+      const text = [...button.childNodes].find(node => node.nodeType === Node.TEXT_NODE && node.textContent.includes('ยืนยันและชำระเงิน'));
+      if (text) text.textContent = text.textContent.replace('ยืนยันและชำระเงิน', 'ยืนยันคำสั่งซื้อ');
+    }
+  })();
+</script>
+<script>
+  document.querySelectorAll('.material-symbols-outlined').forEach(icon => {
+    if (icon.textContent.trim() === 'lock') icon.remove();
+  });
+</script>
+<style id="emoji-font-fallback">body, button, input, textarea, select { font-family: 'IBM Plex Sans Thai', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }</style>
+<script>
+  (() => {
+    const cart = () => JSON.parse(localStorage.getItem('sart-cart') || '[]');
+    const badge = document.querySelector('[data-path="cart"] span:last-child');
+    const updateBadge = () => { const count = cart().reduce((sum, item) => sum + Number(item.qty || 0), 0); if (badge) { badge.textContent = count; badge.hidden = count === 0; } };
+    updateBadge();
+    window.addEventListener('storage', event => { if (event.key === 'sart-cart') updateBadge(); });
+    document.querySelector('[data-path="cart"]')?.addEventListener('click', event => { event.preventDefault(); window.location.href = './cart.html'; });
+    document.querySelector('[data-path="explore"]')?.addEventListener('click', event => { event.preventDefault(); window.location.href = './index.html'; });
+  })();
+</script>
+<a href="./index.html" aria-label="กลับหน้าแรก" style="position:fixed;left:1rem;bottom:1rem;z-index:60;display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1rem;border-radius:999px;background:#7e5539;color:#fff;font-family:'Prompt',sans-serif;font-weight:700;font-size:.85rem;box-shadow:0 5px 16px #633e2440;text-decoration:none">← กลับหน้าแรก</a>
+<style>[data-path="wishlist"] { display: none !important; }</style>

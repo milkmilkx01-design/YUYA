@@ -1,0 +1,16 @@
+/* Modern Business visual layer for the storefront */
+.hero-banner > div{border-radius:28px!important;box-shadow:0 18px 50px rgba(92,56,30,.10)!important}
+.hero-banner .lg\:col-span-5 > div{position:relative;isolation:isolate}
+.hero-banner .lg\:col-span-5 > div::after{content:"";position:absolute;inset:auto 0 0;height:36%;background:linear-gradient(transparent,rgba(44,26,12,.24));pointer-events:none;z-index:0}
+.hero-banner .lg\:col-span-5 img{filter:saturate(1.08) contrast(1.03);object-position:center;transform-origin:center;will-change:transform}
+.hero-banner .lg\:col-span-5 .absolute.bottom-4{z-index:1;backdrop-filter:blur(12px);background:rgba(255,255,255,.90)!important;border-color:rgba(200,138,54,.25)!important}
+.hero-banner h1{letter-spacing:-.035em}
+.hero-banner h1 span{text-decoration-thickness:3px;text-underline-offset:7px}
+.product-showcase article{border-color:rgba(92,56,30,.13)!important;box-shadow:0 8px 20px rgba(92,56,30,.05);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.product-showcase article:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(92,56,30,.12);border-color:rgba(200,138,54,.45)!important}
+.product-showcase article img{background:#f5eadb;object-position:center;transition:transform .45s ease,filter .45s ease}
+.product-showcase article:hover img{filter:saturate(1.08) contrast(1.02)}
+.product-showcase article button[aria-label*="wishlist"]{backdrop-filter:blur(8px);background:rgba(255,255,255,.88)!important}
+@media(max-width:1023px){.hero-banner .lg\:col-span-5{min-height:360px}.hero-banner .lg\:col-span-5 img{max-height:420px}.product-showcase article img{object-position:center}}
+@media(max-width:639px){.hero-banner{padding-left:12px!important;padding-right:12px!important}.hero-banner > div{border-radius:20px!important}.hero-banner .lg\:col-span-5{min-height:250px;padding:14px!important}.hero-banner .lg\:col-span-5 > div{aspect-ratio:4/3;max-width:none!important}.hero-banner h1{font-size:32px!important;line-height:1.15!important}.hero-banner p{font-size:14px!important;line-height:1.7!important}.product-showcase{padding-left:12px!important;padding-right:12px!important}.product-showcase .grid{gap:10px!important}.product-showcase article h3{font-size:13px!important;line-height:1.4!important}.product-showcase article .aspect-\[4\/5\]{aspect-ratio:1/1!important}.product-showcase article .p-5{padding:12px!important}}
+@media(prefers-reduced-motion:reduce){.hero-banner *, .product-showcase *{transition:none!important;animation:none!important}}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตะกร้าสินค้า | สารทเมืองเพชร</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'IBM Plex Sans Thai',sans-serif}h1,h2,h3,button{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="min-h-screen bg-[#fdf9f1] text-[#2d241f]">
+  <header class="border-b border-[#eadbc9] bg-white/90 px-4 py-4 shadow-sm backdrop-blur md:px-10">
+    <div class="mx-auto flex max-w-6xl items-center justify-between">
+      <a href="./index.html" class="text-xl font-bold text-[#7e5539]">สารทเมืองเพชร 🌾</a>
+      <a href="./index.html" class="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-[#7e5539] hover:bg-[#fff1df]">
+        <i data-lucide="arrow-left" class="h-4 w-4"></i> เลือกซื้อสินค้าต่อ
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-8 md:px-10 md:py-12">
+    <div class="mb-8">
+      <p class="mb-2 text-sm font-semibold text-[#a86c35]">SHOPPING CART</p>
+      <h1 class="text-3xl font-bold text-[#633e24]">ตะกร้าสินค้า</h1>
+       <p class="mt-2 text-sm text-[#77685d]">ตรวจสอบรายการสินค้าและจำนวนก่อนดำเนินการสั่งซื้อ</p>
+       <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-[#b8d9c4] bg-[#effaf2] px-4 py-2 text-xs font-semibold text-[#356b4a]">
+         <span>✓</span><span>เลือกซื้อและสั่งซื้อได้เลย ไม่ต้องสมัครสมาชิกก่อน</span>
+       </div>
+    </div>
+
+    <div id="empty-cart" class="hidden rounded-3xl border border-dashed border-[#d9c1a9] bg-white p-12 text-center shadow-sm">
+      <i data-lucide="shopping-basket" class="mx-auto mb-4 h-14 w-14 text-[#c88a36]"></i>
+      <h2 class="text-2xl font-bold text-[#633e24]">ยังไม่มีสินค้าในตะกร้า</h2>
+      <p class="mt-2 text-[#77685d]">เลือกกระยาสารทที่ชอบแล้วเพิ่มลงตะกร้าได้เลยค่ะ</p>
+      <a href="./index.html" class="mt-6 inline-flex rounded-full bg-[#7e5539] px-6 py-3 font-semibold text-white hover:bg-[#633e24]">ไปเลือกสินค้า</a>
+    </div>
+
+    <div id="cart-layout" class="grid gap-6 lg:grid-cols-[1fr_360px]">
+      <section class="rounded-3xl bg-white p-4 shadow-sm md:p-6">
+        <div class="mb-4 flex items-center justify-between border-b border-[#f0e4d8] pb-4">
+          <h2 class="text-xl font-bold text-[#633e24]">รายการสินค้า</h2>
+          <span id="item-count" class="rounded-full bg-[#fff1df] px-3 py-1 text-sm font-semibold text-[#7e5539]"></span>
+        </div>
+        <div id="cart-items" class="divide-y divide-[#f0e4d8]"></div>
+      </section>
+
+      <aside class="h-fit rounded-3xl bg-[#fff8ef] p-6 shadow-sm ring-1 ring-[#eadbc9] lg:sticky lg:top-6">
+        <h2 class="mb-5 text-xl font-bold text-[#633e24]">สรุปคำสั่งซื้อ</h2>
+        <div class="space-y-3 text-sm">
+          <div class="flex justify-between"><span class="text-[#77685d]">ยอดสินค้า</span><span id="subtotal">฿0</span></div>
+          <div class="flex justify-between"><span class="text-[#77685d]">ค่าจัดส่ง</span><span id="shipping">฿0</span></div>
+          <p class="text-xs text-[#a86c35]">จัดส่งฟรีเมื่อซื้อครบ ฿399</p>
+        </div>
+        <div class="my-5 border-t border-[#eadbc9]"></div>
+        <div class="mb-6 flex items-center justify-between"><span class="font-bold text-[#633e24]">ยอดรวมทั้งหมด</span><span id="total" class="text-2xl font-bold text-[#a55b2a]">฿0</span></div>
+        <button id="checkout" class="flex w-full items-center justify-center gap-2 rounded-full bg-[#7e5539] px-5 py-3 font-semibold text-white transition hover:bg-[#633e24]">
+           <i data-lucide="credit-card" class="h-5 w-5"></i> ชำระเงินต่อในฐานะลูกค้าทั่วไป
+        </button>
+        <p class="mt-3 text-center text-xs text-[#77685d]">ชำระเงินปลอดภัย รองรับพร้อมเพย์และบัตรเครดิต</p>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    const money = value => `฿${Number(value || 0).toLocaleString('th-TH')}`;
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[char]));
+    const safeImage = value => { try { const url = new URL(String(value || '')); return ['http:', 'https:'].includes(url.protocol) ? url.href : ''; } catch { return ''; } };
+    const normalizeCart = value => Array.isArray(value) ? value.map(item => ({ name: String(item?.name || 'สินค้า'), price: Math.max(0, Number(item?.price) || 0), qty: Math.min(99, Math.max(1, Number(item?.qty) || 1)), image: safeImage(item?.image) })).filter(item => item.price > 0) : [];
+    const readCart = () => { try { return normalizeCart(JSON.parse(localStorage.getItem('sart-cart') || '[]')); } catch { return []; } };
+    const saveCart = cart => localStorage.setItem('sart-cart', JSON.stringify(normalizeCart(cart)));
+    const cartItems = document.getElementById('cart-items');
+
+    function renderCart() {
+      const cart = readCart();
+      const empty = document.getElementById('empty-cart');
+      const layout = document.getElementById('cart-layout');
+      empty.classList.toggle('hidden', cart.length > 0);
+      layout.classList.toggle('hidden', cart.length === 0);
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('item-count').textContent = `${count} ชิ้น`;
+      cartItems.innerHTML = cart.map((item, index) => `
+        <article class="flex gap-4 py-5 first:pt-1">
+          <img src="${item.image || 'https://lh3.googleusercontent.com/aida/ALJJyrD57kIBkF5KkjqOaEtE8c3N6PkFtchr48B7oVEmZN8zyhusOophrL7tyOu72cwm-fdgS_SUdIOroaGUP_vHj4fqqQlkUuzJIzAzlHsL2cNfQ0eCI__XfutXhUAoxLagxM2r8hXI8ZTnmqrvg4CPUFE_mGzvnxSj6XVhj_fBrExGu0XXcS__0KQMlUyViyEqEnjKwo3-Xamw8kSIkcmEJy5kBGOz6hqsnQg_5J0L6qJTSg'}" alt="${item.name}" class="h-24 w-24 shrink-0 rounded-2xl object-cover ring-1 ring-[#eadbc9]">
+          <div class="min-w-0 flex-1">
+            <div class="flex items-start justify-between gap-3">
+              <div><h3 class="font-bold text-[#633e24]">${escapeHtml(item.name)}</h3><p class="mt-1 text-sm text-[#a86c35]">ราคาต่อชิ้น ${money(item.price)}</p></div>
+              <button class="remove-item rounded-full p-2 text-[#9c7b63] hover:bg-[#fff1df] hover:text-red-600" data-index="${index}" aria-label="ลบสินค้า"><i data-lucide="trash-2" class="h-4 w-4"></i></button>
+            </div>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="flex items-center rounded-full border border-[#eadbc9] bg-[#fffaf4] p-1">
+                <button class="change-qty flex h-7 w-7 items-center justify-center rounded-full hover:bg-[#fff1df]" data-index="${index}" data-delta="-1" aria-label="ลดจำนวน"><i data-lucide="minus" class="h-4 w-4"></i></button>
+                <span class="w-9 text-center text-sm font-semibold">${item.qty}</span>
+                <button class="change-qty flex h-7 w-7 items-center justify-center rounded-full hover:bg-[#fff1df]" data-index="${index}" data-delta="1" aria-label="เพิ่มจำนวน"><i data-lucide="plus" class="h-4 w-4"></i></button>
+              </div>
+              <strong class="text-lg text-[#7e5539]">${money(item.price * item.qty)}</strong>
+            </div>
+          </div>
+        </article>`).join('');
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const shipping = subtotal === 0 || subtotal >= 399 ? 0 : 40;
+      document.getElementById('subtotal').textContent = money(subtotal);
+      document.getElementById('shipping').textContent = shipping ? money(shipping) : 'ฟรี';
+      document.getElementById('total').textContent = money(subtotal + shipping);
+      document.querySelectorAll('.remove-item').forEach(button => button.onclick = () => { const next = readCart(); next.splice(Number(button.dataset.index), 1); saveCart(next); renderCart(); });
+      document.querySelectorAll('.change-qty').forEach(button => button.onclick = () => { const next = readCart(); const item = next[Number(button.dataset.index)]; item.qty = Math.max(1, item.qty + Number(button.dataset.delta)); saveCart(next); renderCart(); });
+      lucide.createIcons();
+    }
+
+    document.getElementById('checkout').onclick = () => { if (readCart().length) window.location.href = './checkout.html'; else alert('ยังไม่มีสินค้าในตะกร้าค่ะ'); };
+    renderCart();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+<style id="emoji-font-fallback">body, button, input, textarea, select { font-family: 'IBM Plex Sans Thai', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }</style>
+<script src="./image-fallback.js"></script>
+<style id="ui-theme-overrides">
+  [class*="bg-[#7e5539]"] { background-color: #e86a75 !important; }
+  [class*="hover:bg-[#633e24]"]:hover { background-color: #c84d68 !important; }
+  [class*="text-[#7e5539]"] { color: #c84d68 !important; }
+  @media (max-width: 640px) {
+    header > div { gap: .5rem; }
+    header a:last-child { padding-left: .75rem; padding-right: .75rem; font-size: .75rem; white-space: nowrap; }
+  }
+</style>
